@@ -1,0 +1,14 @@
+C:\Users\Emilly\OneDrive\Documentos\Aula20\Questao7\obj\Debug\net8.0\Questao7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Emilly\OneDrive\Documentos\Aula20\Questao7\obj\Debug\net8.0\Questao7.AssemblyInfoInputs.cache
+C:\Users\Emilly\OneDrive\Documentos\Aula20\Questao7\obj\Debug\net8.0\Questao7.AssemblyInfo.cs
+C:\Users\Emilly\OneDrive\Documentos\Aula20\Questao7\obj\Debug\net8.0\Questao7.csproj.CoreCompileInputs.cache
+C:\Users\Emilly\OneDrive\Documentos\Aula20\Questao7\bin\Debug\net8.0\Questao7.exe
+C:\Users\Emilly\OneDrive\Documentos\Aula20\Questao7\bin\Debug\net8.0\Questao7.deps.json
+C:\Users\Emilly\OneDrive\Documentos\Aula20\Questao7\bin\Debug\net8.0\Questao7.runtimeconfig.json
+C:\Users\Emilly\OneDrive\Documentos\Aula20\Questao7\bin\Debug\net8.0\Questao7.dll
+C:\Users\Emilly\OneDrive\Documentos\Aula20\Questao7\bin\Debug\net8.0\Questao7.pdb
+C:\Users\Emilly\OneDrive\Documentos\Aula20\Questao7\obj\Debug\net8.0\Questao7.dll
+C:\Users\Emilly\OneDrive\Documentos\Aula20\Questao7\obj\Debug\net8.0\refint\Questao7.dll
+C:\Users\Emilly\OneDrive\Documentos\Aula20\Questao7\obj\Debug\net8.0\Questao7.pdb
+C:\Users\Emilly\OneDrive\Documentos\Aula20\Questao7\obj\Debug\net8.0\Questao7.genruntimeconfig.cache
+C:\Users\Emilly\OneDrive\Documentos\Aula20\Questao7\obj\Debug\net8.0\ref\Questao7.dll
